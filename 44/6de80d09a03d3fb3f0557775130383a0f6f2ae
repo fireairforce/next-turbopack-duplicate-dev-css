@@ -1,0 +1,38 @@
+.gitignore
+  h_68573d66d8a64f 1-4
+README.md
+  h_68573d66d8a64f 1-22
+app/a.css
+  h_68573d66d8a64f 1
+app/a.js
+  h_68573d66d8a64f 1-3
+app/b.css
+  h_68573d66d8a64f 1
+app/b.js
+  h_68573d66d8a64f 1-3
+app/c.css
+  h_68573d66d8a64f 1
+app/c.js
+  h_68573d66d8a64f 1-3
+app/layout.js
+  h_68573d66d8a64f 1-7
+app/page.js
+  h_68573d66d8a64f 1-33
+app/shared.css
+  h_68573d66d8a64f 1
+next.config.js
+  h_68573d66d8a64f 1-8
+package.json
+  h_68573d66d8a64f 1-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "446de80d09a03d3fb3f0557775130383a0f6f2ae",
+  "prompts": {},
+  "humans": {
+    "h_68573d66d8a64f": {
+      "author": "zoomdong <zoomdong@U-0K627Y2C-2335.local>"
+    }
+  }
+}
